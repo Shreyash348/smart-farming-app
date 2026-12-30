@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:background="#FFFFFF"
+    android:elevation="2dp"
+    android:layout_marginBottom="6dp">
+
+    <!-- PRODUCT IMAGE -->
+    <ImageView
+        android:id="@+id/cartItemImage"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_launcher_foreground"/>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:paddingStart="10dp">
+
+        <TextView
+            android:id="@+id/cartItemName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Product Name"
+            android:textColor="#1E3D59"
+            android:textSize="15sp"
+            android:maxLines="2"
+            android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/cartItemPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹0.00"
+            android:textColor="#1E3D59"
+            android:textSize="13sp"/>
+
+        <!-- Quantity Row -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnMinus"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/minus"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside"/>
+
+            <TextView
+                android:id="@+id/cartItemQuantity"
+                android:text="1"
+                android:layout_width="28dp"
+                android:layout_height="22dp"
+                android:gravity="center"
+                android:textSize="13sp"
+                android:textColor="#1E3D59"/>
+
+            <ImageButton
+                android:id="@+id/btnPlus"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/plus"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- REMOVE BUTTON -->
+    <ImageButton
+        android:id="@+id/btnRemove"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/close"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"/>
+
+</LinearLayout>

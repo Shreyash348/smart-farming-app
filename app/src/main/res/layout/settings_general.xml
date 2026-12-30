@@ -1,0 +1,77 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="6dp">
+
+        <LinearLayout
+            android:padding="16dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Section Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚙ General"
+                style="@style/SectionTitle"/>
+
+            <!-- Dark Mode -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_dark_theme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌙 Dark Mode"
+                style="@style/PremiumSwitch"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#EEEEEE"/>
+
+            <!-- Notifications -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_notifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔔 Notifications"
+                style="@style/PremiumSwitch"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#EEEEEE"/>
+
+            <!-- Sound -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_sound_alerts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔊 Sound Alerts"
+                style="@style/PremiumSwitch"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#EEEEEE"/>
+
+            <!-- Celsius -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_celsius"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌡 Use Celsius"
+                style="@style/PremiumSwitch"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</merge>

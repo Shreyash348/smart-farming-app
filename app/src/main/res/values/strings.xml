@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">SmartFarmingApp</string>
+    <string name="settings">Settings</string>
+    <string name="customize_experience">Customize your experience</string>
+    <string name="farmer_name">Farmer Name</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="keep_screen_on">Keep Screen On</string>
+    <string name="cloud_sync">Cloud Sync</string>
+    <string name="backup_to_cloud">Backup to Cloud</string>
+    <string name="restore_from_cloud">Restore from Cloud</string>
+    <string name="reset_settings">Reset Settings</string>
+    <string name="logout">Logout</string>
+    <string name="home">Home</string>
+    <string name="control">Control</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="smart_farming">🌾 Smart Farming</string>
+    <string name="next_gen_ai_iot">Next-Gen AI &amp; IoT Agriculture Solution</string>
+    <string name="welcome_farmer">Welcome, Farmer</string>
+    <string name="growing_smarter">Growing Smarter, Farming Better</string>
+    <string name="weather">Weather</string>
+    <string name="market">Market</string>
+    <string name="live_farm_analytics">📊 Live Farm Analytics</string>
+    <string name="real_time_monitoring">🌱 Real-time soil • 💧 humidity • 🌡 temperature monitoring</string>
+    <string name="smart_farming_v2">🚀 Smart Farming v2.0</string>
+    <string name="ai_iot_precision">AI • IoT • Precision Agriculture</string>
+    <string name="change_language">Change Language</string>
+    <string name="select_language">Select Language</string>
+    <string name="english">English</string>
+    <string name="hindi">Hindi</string>
+    <string name="marathi">Marathi</string>
+
+    <!-- AI Mode -->
+    <string name="ai_farm_doctor">🌿 AI Farm Doctor</string>
+    <string name="ai_guide">Your expert agriculture guide</string>
+    <string name="describe_issue">Describe your crop issue...</string>
+    <string name="new_chat">+ New Chat</string>
+    <string name="recent_chats">Recent Chats</string>
+
+    <!-- Weather -->
+    <string name="weather_forecast">Weather Forecast</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind_speed">Wind Speed</string>
+    <string name="search_city">Search city...</string>
+    <string name="feels_like">Feels like</string>
+    <string name="pressure">Pressure</string>
+    <string name="visibility">Visibility</string>
+    <string name="uv_index">UV Index</string>
+    <string name="rain_chance">Rain Chance</string>
+    <string name="wind">Wind</string>
+    <string name="condition">Condition</string>
+    <string name="city">City</string>
+
+    <!-- Control Center -->
+    <string name="control_center">Control Center</string>
+    <string name="manage_remotely">Manage your farm devices remotely</string>
+    <string name="water_pump">Water Pump</string>
+    <string name="cooling_fan">Cooling Fan</string>
+    <string name="shelter">Shelter</string>
+    <string name="auto_irrigation">Auto Irrigation</string>
+    <string name="off">OFF</string>
+    <string name="on">ON</string>
+    <string name="closed">CLOSED</string>
+    <string name="open">OPEN</string>
+    <string name="disabled">DISABLED</string>
+    <string name="enabled">ENABLED</string>
+
+    <!-- Mart -->
+    <string name="smart_farming_mart">Smart Farming Mart</string>
+    <string name="search_products">Search products...</string>
+    <string name="view_cart">🛒 View Cart</string>
+    <string name="cart_count">Cart: %d</string>
+    <string name="your_cart">🛒 Your Cart</string>
+    <string name="total_price">Total: ₹%.2f</string>
+    <string name="proceed_checkout">💳 Proceed To Checkout</string>
+    <string name="add_to_cart">ADD TO CART</string>
+
+    <!-- About -->
+    <string name="smart_farming_system">Smart Farming System</string>
+    <string name="about_project">About Project</string>
+    <string name="project_details">📱 Project Details</string>
+    <string name="project_name_label">• Project: Smart Farming System</string>
+    <string name="course_label">• Course: Diploma CO</string>
+    <string name="version_label">• Version: 2.0</string>
+    <string name="project_team">👨‍🎓 Project Team</string>
+    <string name="technologies_used">⚙️ Technologies Used</string>
+    <string name="project_description">📄 Project Description</string>
+    <string name="project_desc_text">This project is developed to help farmers using modern technology like AI, IoT and Automation. The system provides smart farming assistance, weather updates, AI crop advisory, and farm management tools.</string>
+</resources>

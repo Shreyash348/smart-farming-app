@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#E8F5E9">
+
+    <!-- App Logo -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="148dp"
+        android:layout_height="151dp"
+        android:layout_marginBottom="15dp"
+        app:cardBackgroundColor="#D9F4D1"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        app:cardPreventCornerOverlap="true">
+
+        <ImageView
+            android:layout_width="136dp"
+            android:layout_height="141dp"
+            android:layout_gravity="center"
+            app:srcCompat="@drawable/logo" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- App Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌱 SMART FARMING SYSTEM"
+        android:textColor="#1B5E20"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Location -->
+    <TextView
+        android:id="@+id/txtLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location: Fetching ..."
+        android:textColor="#2E7D32"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center"/>
+
+    <!-- Weather -->
+    <TextView
+        android:id="@+id/txtWeather"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Weather: Fetching ..."
+        android:textColor="#2E7D32"
+        android:textSize="18sp"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"/>
+
+    <!-- ProgressBar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:layout_gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Loading..."
+        android:textColor="#388E3C"
+        android:textSize="14sp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"/>
+</LinearLayout>

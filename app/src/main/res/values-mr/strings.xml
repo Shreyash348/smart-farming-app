@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">स्मार्ट फार्मिंग ॲप</string>
+    <string name="settings">सेटिंग्ज</string>
+    <string name="customize_experience">तुमचा अनुभव कस्टमाइझ करा</string>
+    <string name="farmer_name">शेतकऱ्याचे नाव</string>
+    <string name="dark_mode">डार्क मोड</string>
+    <string name="enable_notifications">सूचना सक्षम करा</string>
+    <string name="keep_screen_on">स्क्रीन चालू ठेवा</string>
+    <string name="cloud_sync">क्लाउड सिंक</string>
+    <string name="backup_to_cloud">क्लाउडवर बॅकअप घ्या</string>
+    <string name="restore_from_cloud">क्लाउडवरून रिस्टोर करा</string>
+    <string name="reset_settings">सेटिंग्ज रिसेट करा</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="home">होम</string>
+    <string name="control">कंट्रोल</string>
+    <string name="ai_assistant">AI सहाय्यक</string>
+    <string name="smart_farming">🌾 स्मार्ट फार्मिंग</string>
+    <string name="next_gen_ai_iot">पुढच्या पिढीचे AI आणि IoT कृषी समाधान</string>
+    <string name="welcome_farmer">स्वागत आहे, शेतकरी</string>
+    <string name="growing_smarter">स्मार्ट विकास, उत्तम शेती</string>
+    <string name="weather">हवामान</string>
+    <string name="market">बाजार</string>
+    <string name="live_farm_analytics">📊 लाइव्ह फार्म ॲनालिटिक्स</string>
+    <string name="real_time_monitoring">🌱 रिअल-टाइम माती • 💧 आर्द्रता • 🌡 तापमान देखरेख</string>
+    <string name="smart_farming_v2">🚀 स्मार्ट फार्मिंग v2.0</string>
+    <string name="ai_iot_precision">AI • IoT • अचूक शेती</string>
+    <string name="change_language">भाषा बदला</string>
+    <string name="select_language">भाषा निवडा</string>
+    <string name="english">इंग्रजी (English)</string>
+    <string name="hindi">हिंदी (Hindi)</string>
+    <string name="marathi">मराठी (Marathi)</string>
+
+    <!-- AI Mode -->
+    <string name="ai_farm_doctor">🌿 AI फार्म डॉक्टर</string>
+    <string name="ai_guide">तुमचा तज्ञ कृषी मार्गदर्शक</string>
+    <string name="describe_issue">तुमच्या पिकाच्या समस्येचे वर्णन करा...</string>
+    <string name="new_chat">+ नवीन चॅट</string>
+    <string name="recent_chats">अलीकडील चॅट्स</string>
+
+    <!-- Weather -->
+    <string name="weather_forecast">हवामानाचा अंदाज</string>
+    <string name="humidity">आर्द्रता</string>
+    <string name="wind_speed">वाऱ्याचा वेग</string>
+    <string name="search_city">शहर शोधा...</string>
+    <string name="feels_like">असे वाटते</string>
+    <string name="pressure">दाब</string>
+    <string name="visibility">दृश्यमानता</string>
+    <string name="uv_index">यूव्ही इंडेक्स</string>
+    <string name="rain_chance">पावसाची शक्यता</string>
+    <string name="wind">वारा</string>
+    <string name="condition">स्थिती</string>
+    <string name="city">शहर</string>
+
+    <!-- Control Center -->
+    <string name="control_center">कंट्रोल सेंटर</string>
+    <string name="manage_remotely">तुमची शेती उपकरणे दूरस्थपणे व्यवस्थापित करा</string>
+    <string name="water_pump">वॉटर पंप</string>
+    <string name="cooling_fan">कूलिंग फॅन</string>
+    <string name="shelter">शेल्टर</string>
+    <string name="auto_irrigation">ऑटो सिंचन</string>
+    <string name="off">बंद</string>
+    <string name="on">चालू</string>
+    <string name="closed">बंद</string>
+    <string name="open">उघडा</string>
+    <string name="disabled">अक्षम</string>
+    <string name="enabled">सक्षम</string>
+
+    <!-- Mart -->
+    <string name="smart_farming_mart">स्मार्ट फार्मिंग मार्ट</string>
+    <string name="search_products">उत्पादने शोधा...</string>
+    <string name="view_cart">🛒 कार्ट पहा</string>
+    <string name="cart_count">कार्ट: %d</string>
+    <string name="your_cart">🛒 तुमची कार्ट</string>
+    <string name="total_price">एकूण: ₹%.2f</string>
+    <string name="proceed_checkout">💳 चेकआउटसाठी पुढे जा</string>
+    <string name="add_to_cart">कार्टमध्ये जोडा</string>
+
+    <!-- About -->
+    <string name="smart_farming_system">स्मार्ट फार्मिंग सिस्टम</string>
+    <string name="about_project">प्रोजेक्टबद्दल</string>
+    <string name="project_details">📱 प्रोजेक्ट तपशील</string>
+    <string name="project_name_label">• प्रोजेक्ट: स्मार्ट फार्मिंग सिस्टम</string>
+    <string name="course_label">• कोर्स: डिप्लोमा CO</string>
+    <string name="version_label">• व्हर्जन: 2.0</string>
+    <string name="project_team">👨‍🎓 प्रोजेक्ट टीम</string>
+    <string name="technologies_used">⚙️ वापरलेली तंत्रज्ञान</string>
+    <string name="project_description">📄 प्रोजेक्ट वर्णन</string>
+    <string name="project_desc_text">हा प्रोजेक्ट AI, IoT आणि ऑटोमेशन यांसारख्या आधुनिक तंत्रज्ञानाचा वापर करून शेतकऱ्यांना मदत करण्यासाठी विकसित केला आहे. ही प्रणाली स्मार्ट फार्मिंग असिस्टन्स, हवामान अपडेट्स, AI पीक सल्ला आणि शेती व्यवस्थापन साधने प्रदान करते.</string>
+</resources>

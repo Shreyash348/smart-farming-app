@@ -1,0 +1,63 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="18dp"
+        app:cardElevation="6dp">
+
+        <LinearLayout
+            android:padding="16dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Section Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔐 Privacy And Data"
+                style="@style/SectionTitle"/>
+
+            <!-- Auto Sync -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_auto_sync"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="☁ Auto Sync"
+                style="@style/PremiumSwitch"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#EEEEEE"/>
+
+            <!-- Location -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 Location Access"
+                style="@style/PremiumSwitch"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="8dp"
+                android:background="#EEEEEE"/>
+
+            <!-- Data Sharing -->
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/cb_data_sharing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🔐 Share Data with AI"
+                style="@style/PremiumSwitch"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</merge>
