@@ -27,6 +27,40 @@ Java, Android Studio, Firebase Auth, Firestore, Realtime Database, Blynk IoT, Op
 
 - Published paper: 'Smart Farming System: IoT-Based Farm Automation with Mobile Control', International Journal of Versatile Research and Analysis (IJVRA), Vol. 4 Issue 3, March 2026, Paper ID: IJVRA2603592 (Impact Factor 9.12 as stated on certificate).
 
+## Project Details
+
+| Field | Details |
+|---|---|
+| Project type | Diploma Final-Year Project |
+| Platform | Android |
+| Language | Java (28 files) |
+| Package | `com.example.smartfarmingapp` |
+| Min SDK / Target SDK / Compile SDK | 24 / 36 / 36 |
+| Permissions | INTERNET, ACCESS_FINE_LOCATION / COARSE_LOCATION, READ_MEDIA_IMAGES, RECORD_AUDIO (voice input in AI mode) |
+
+## Key Screens / Activities
+
+- Welcome / Login / Register (Firebase Auth)
+- Main dashboard
+- AI Mode - leaf photo disease identification + AI treatment chat
+- Weather (current location + city search)
+- Live IoT data, Pump Control, Shelter Control (Blynk)
+- Shopping Mart, Cart, Checkout, Order History
+- Settings, Health, About
+
+## Highlights
+
+- Diploma final-year project - the concept behind my published IJVRA research paper (Vol. 4 Issue 3, March 2026, Paper ID IJVRA2603592)
+- Combined AI vision, weather, IoT control and e-commerce in one app
+- SQLite local database + Firebase sync
+
+## Screenshots & Activity Pages
+
+![Activity page 1](docs/screenshots/screen-1.png)
+
+Activity-page screenshot(s) from running the app on an emulator.
+
+
 ## Author
 **Shreyash Patil** - Android Developer (Java / Kotlin), B.E. Information Technology student.
 GitHub: [@Shreyash348](https://github.com/Shreyash348) - Email: patilshreyash0701@gmail.com
